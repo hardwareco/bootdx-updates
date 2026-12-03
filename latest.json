@@ -1,7 +1,7 @@
 {
-  "version": "0.2.13",
-  "file": "bootdx-0.2.13.bin",
-  "size": 1659280,
-  "sha256": "ed5d0e0fdf9042f6c17b10b13f71b18e300230954728c33db689046738da1263",
-  "notes": "Fixes the frame showing no intros after the switch to .bdx files."
+  "version": "0.2.15",
+  "file": "bootdx-0.2.15.bin",
+  "size": 1660128,
+  "sha256": "2b8d74497cf50f89b0e00521c82d67f56d0dcf1cbc073bf25390383a5860e745",
+  "notes": "Fixes one-tap updates: the frame couldn't connect to the update server (not enough memory for the secure connection).\nFixes the frame showing no intros after the switch to .bdx files."
 }
