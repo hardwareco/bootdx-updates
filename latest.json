@@ -1,7 +1,7 @@
 {
-  "version": "0.2.12",
-  "file": "bootdx-0.2.12.bin",
-  "size": 1659104,
-  "sha256": "41ee41048088e41960b15a0e0b7d07f75142e401bf5b5a270d8d84df959c0139",
-  "notes": "New spec-sheet look for the frame's web page.\nUpdates now work without an access key.\nIntro files are now .bdx: run 08-convert-sd-card on your card (before or after installing)."
+  "version": "0.2.13",
+  "file": "bootdx-0.2.13.bin",
+  "size": 1659280,
+  "sha256": "ed5d0e0fdf9042f6c17b10b13f71b18e300230954728c33db689046738da1263",
+  "notes": "Fixes the frame showing no intros after the switch to .bdx files."
 }
