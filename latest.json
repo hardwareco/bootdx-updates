@@ -1,7 +1,7 @@
 {
-  "version": "0.2.19",
-  "file": "bootdx-0.2.19.bin",
-  "size": 1684096,
-  "sha256": "9ae700be59dd3d27190c4c9b1f23dcbef8860bfbf65e1b1b25c0c6143bb70d31",
-  "notes": "Fix: the frame no longer restarts after an intro is added from the web page, and the name you give it sticks.\nSafer updates: if a new firmware fails to start, the frame goes back to the one before by itself.\nThe library file (names, order, ticks) can no longer be replaced by a damaged copy.\nStatus now shows why the frame last restarted and its free memory (for troubleshooting).\nIncludes everything from 0.2.16-0.2.18: new intros that play once and fade out, Skip logos / Skip story scrolls, per-intro volume, One run play time, smoother picture, prototype ticks and Shuffle, new screen look, red low-battery frame, front power light on pin 16."
+  "version": "0.2.20",
+  "file": "bootdx-0.2.20.bin",
+  "size": 1688176,
+  "sha256": "9e113912074c4e966010c596633269692ede1371bc0782feac0e20beaafb46e7",
+  "notes": "New: the frame can tell when it is plugged in. Status shows On battery or Plugged in (charging), and there are no battery warnings while plugged in.\nNew: Record battery log (Settings > Sleep). One line every 30 seconds on the SD card, downloadable from Status, for working out the battery percentages. Light on power.\nNever sleep now also works with no button board.\nIncludes everything from 0.2.19: no restart after adding an intro, names stick, safer updates, and troubleshooting info on the Status tab."
 }
