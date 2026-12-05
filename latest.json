@@ -1,7 +1,7 @@
 {
-  "version": "0.2.15",
-  "file": "bootdx-0.2.15.bin",
-  "size": 1660128,
-  "sha256": "2b8d74497cf50f89b0e00521c82d67f56d0dcf1cbc073bf25390383a5860e745",
-  "notes": "Fixes one-tap updates: the frame couldn't connect to the update server (not enough memory for the secure connection).\nFixes the frame showing no intros after the switch to .bdx files."
+  "version": "0.2.16",
+  "file": "bootdx-0.2.16.bin",
+  "size": 1677552,
+  "sha256": "7c7f0a9f0067829cb18e42b7547a2f0805d3f490a99d1ce9ba640ce708c4028c",
+  "notes": "New intros play once and fade out at the end, and can skip company logos and story scrolls (Settings). Each intro sets its own volume level. Play time now starts at One run.\nSmoother picture: it now moves on every screen refresh.\nPrototype mode follows the tick boxes and Shuffle.\nNew look for the frame's own screens. A thin red frame around the picture means the battery is getting low."
 }
