@@ -1,7 +1,7 @@
 {
-  "version": "0.2.20",
-  "file": "bootdx-0.2.20.bin",
-  "size": 1688176,
-  "sha256": "9e113912074c4e966010c596633269692ede1371bc0782feac0e20beaafb46e7",
-  "notes": "New: the frame can tell when it is plugged in. Status shows On battery or Plugged in (charging), and there are no battery warnings while plugged in.\nNew: Record battery log (Settings > Sleep). One line every 30 seconds on the SD card, downloadable from Status, for working out the battery percentages. Light on power.\nNever sleep now also works with no button board.\nIncludes everything from 0.2.19: no restart after adding an intro, names stick, safer updates, and troubleshooting info on the Status tab."
+  "version": "0.2.21",
+  "file": "bootdx-0.2.21.bin",
+  "size": 1688736,
+  "sha256": "48f461ecdc26ede5f86600837f17c0bb2dc4ee6b1d1a6aff01847e256c05d0e7",
+  "notes": "New: the library is more compact. Each intro's name runs across the top, with the poster, length, on/off switch and buttons in one band beside the poster.\nFix: adding an intro could fail with \"Can't create the file on the SD card\" after a dropped upload left the frame's memory fragmented. Uploads now use a smaller buffer when needed.\nIncludes 0.2.20: plugged-in detection (no battery warnings while plugged in), the battery log for calibration, and Never sleep without the button board."
 }
