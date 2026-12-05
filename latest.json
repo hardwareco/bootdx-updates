@@ -1,7 +1,7 @@
 {
-  "version": "0.2.18",
-  "file": "bootdx-0.2.18.bin",
-  "size": 1678560,
-  "sha256": "bb78578f4d57c2584c19d0137467b2f9638d83deb3738a92136a46f267b00792",
-  "notes": "Fix: adding intros from the web page works again (every upload was refused with \"Missing or invalid id\").\nNew intros play once and fade out at the end, and can skip company logos and story scrolls (Settings). Each intro sets its own volume level. Play time now starts at One run.\nSmoother picture: it now moves on every screen refresh.\nPrototype mode follows the tick boxes and Shuffle.\nNew look for the frame's own screens. A thin red frame around the picture means the battery is getting low.\nFront power light (prototype): an LED on pin 16 lights when the frame wakes and follows the screen brightness."
+  "version": "0.2.19",
+  "file": "bootdx-0.2.19.bin",
+  "size": 1684096,
+  "sha256": "9ae700be59dd3d27190c4c9b1f23dcbef8860bfbf65e1b1b25c0c6143bb70d31",
+  "notes": "Fix: the frame no longer restarts after an intro is added from the web page, and the name you give it sticks.\nSafer updates: if a new firmware fails to start, the frame goes back to the one before by itself.\nThe library file (names, order, ticks) can no longer be replaced by a damaged copy.\nStatus now shows why the frame last restarted and its free memory (for troubleshooting).\nIncludes everything from 0.2.16-0.2.18: new intros that play once and fade out, Skip logos / Skip story scrolls, per-intro volume, One run play time, smoother picture, prototype ticks and Shuffle, new screen look, red low-battery frame, front power light on pin 16."
 }
