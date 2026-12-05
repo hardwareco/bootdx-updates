@@ -1,7 +1,7 @@
 {
-  "version": "0.2.17",
-  "file": "bootdx-0.2.17.bin",
-  "size": 1678000,
-  "sha256": "214696a5be612debb296e9eddcd70725ffe2480b4c53b94cd450930ac7df8359",
-  "notes": "New intros play once and fade out at the end, and can skip company logos and story scrolls (Settings). Each intro sets its own volume level. Play time now starts at One run.\nSmoother picture: it now moves on every screen refresh.\nPrototype mode follows the tick boxes and Shuffle.\nNew look for the frame's own screens. A thin red frame around the picture means the battery is getting low.\nFront power light (prototype): an LED on pin 16 lights when the frame wakes and follows the screen brightness."
+  "version": "0.2.18",
+  "file": "bootdx-0.2.18.bin",
+  "size": 1678560,
+  "sha256": "bb78578f4d57c2584c19d0137467b2f9638d83deb3738a92136a46f267b00792",
+  "notes": "Fix: adding intros from the web page works again (every upload was refused with \"Missing or invalid id\").\nNew intros play once and fade out at the end, and can skip company logos and story scrolls (Settings). Each intro sets its own volume level. Play time now starts at One run.\nSmoother picture: it now moves on every screen refresh.\nPrototype mode follows the tick boxes and Shuffle.\nNew look for the frame's own screens. A thin red frame around the picture means the battery is getting low.\nFront power light (prototype): an LED on pin 16 lights when the frame wakes and follows the screen brightness."
 }
