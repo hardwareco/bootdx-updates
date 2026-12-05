@@ -1,7 +1,7 @@
 {
-  "version": "0.2.21",
-  "file": "bootdx-0.2.21.bin",
-  "size": 1688736,
-  "sha256": "48f461ecdc26ede5f86600837f17c0bb2dc4ee6b1d1a6aff01847e256c05d0e7",
-  "notes": "New: the library is more compact. Each intro's name runs across the top, with the poster, length, on/off switch and buttons in one band beside the poster.\nFix: adding an intro could fail with \"Can't create the file on the SD card\" after a dropped upload left the frame's memory fragmented. Uploads now use a smaller buffer when needed.\nIncludes 0.2.20: plugged-in detection (no battery warnings while plugged in), the battery log for calibration, and Never sleep without the button board."
+  "version": "0.3.0",
+  "file": "bootdx-0.3.0.bin",
+  "size": 1735552,
+  "sha256": "da240618e4093f19714162df0d9c24a85073e3b414780f3b3e53e5a636f007b7",
+  "notes": "New: get intros from bootdx.com. Library > Add intros > Get intros opens bootdx.com/intros, where you pick intros and the frame downloads them by itself (INTROS 3/12 on its screen). Intros you add yourself are never removed.\nNew: linking a phone on bootdx.com shows a 4-digit code on the frame, then LINKED.\nNew: on battery, downloads wait until you plug in or press Proceed.\nNew: Factory reset (Status) erases every intro, all settings, Wi-Fi and the bootdx.com link.\nThe frame page says BDX-Color and has a feedback link.\nOther websites can no longer send changes to the frame."
 }
