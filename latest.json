@@ -1,7 +1,7 @@
 {
-  "version": "0.3.1",
-  "file": "bootdx-0.3.1.bin",
-  "size": 1735888,
-  "sha256": "d8f7e5c77e644f347ab1a8d73cb938d52ace89d1ff10c52614ed81d43ff95947",
-  "notes": "Fix: the bootdx.com connection used too much of the frame's fast memory, which could make uploads or the web page fail. It now uses the larger memory instead.\nIncludes everything from 0.3.0 (intro installer, Factory reset, BDX-Color)."
+  "version": "0.3.2",
+  "file": "bootdx-0.3.2.bin",
+  "size": 1735600,
+  "sha256": "6fb687f5c638f7d050d8de0bc1c5a39d00e2d08911c8ad48bba042e83a1b6862",
+  "notes": "Fix: the bootdx.com connection used too much of the frame's fast memory, so Check now and one-tap installs couldn't start. It now uses the larger memory.\nFix: a list from bootdx.com starts right away instead of waiting for the frame to finish checking the intros already on the card.\nIncludes everything from 0.3.0 (intro installer, Factory reset, BDX-Color)."
 }
