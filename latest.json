@@ -1,7 +1,7 @@
 {
-  "version": "0.3.3",
-  "file": "bootdx-0.3.3.bin",
-  "size": 1736064,
-  "sha256": "e89912f25d79961e7d5ad0bf32988841613d377a4b3886d4bd1821ee6f27944b",
-  "notes": "New: uploading mode. Anything coming in (an intro, a firmware update, a list from bootdx.com) switches the frame to the progress screen right away and keeps it awake. The screen stays a few seconds after each file, so a folder of intros doesn't flick back to intros in between.\nFix: the bootdx.com connection used too much of the frame's fast memory, so Check now and one-tap installs couldn't start.\nFix: a list from bootdx.com starts right away.\nIncludes everything from 0.3.0 (intro installer, Factory reset, BDX-Color)."
+  "version": "0.3.4",
+  "file": "bootdx-0.3.4.bin",
+  "size": 1733840,
+  "sha256": "e004cb5676350e0e27350c7b5f813d4a4ee4854e1f1846adb519071c202d2660",
+  "notes": "Fix: the frame's screen no longer garbles while a firmware update is being written. The progress bar stays clean (the install of this version itself still runs the old screen code; the next one shows the fix).\nIncludes everything from 0.3.3 (uploading mode, memory fix, intro installer)."
 }
