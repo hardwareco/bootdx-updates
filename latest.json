@@ -1,7 +1,7 @@
 {
-  "version": "0.3.0",
-  "file": "bootdx-0.3.0.bin",
-  "size": 1735552,
-  "sha256": "da240618e4093f19714162df0d9c24a85073e3b414780f3b3e53e5a636f007b7",
-  "notes": "New: get intros from bootdx.com. Library > Add intros > Get intros opens bootdx.com/intros, where you pick intros and the frame downloads them by itself (INTROS 3/12 on its screen). Intros you add yourself are never removed.\nNew: linking a phone on bootdx.com shows a 4-digit code on the frame, then LINKED.\nNew: on battery, downloads wait until you plug in or press Proceed.\nNew: Factory reset (Status) erases every intro, all settings, Wi-Fi and the bootdx.com link.\nThe frame page says BDX-Color and has a feedback link.\nOther websites can no longer send changes to the frame."
+  "version": "0.3.1",
+  "file": "bootdx-0.3.1.bin",
+  "size": 1735888,
+  "sha256": "d8f7e5c77e644f347ab1a8d73cb938d52ace89d1ff10c52614ed81d43ff95947",
+  "notes": "Fix: the bootdx.com connection used too much of the frame's fast memory, which could make uploads or the web page fail. It now uses the larger memory instead.\nIncludes everything from 0.3.0 (intro installer, Factory reset, BDX-Color)."
 }
